@@ -1,0 +1,13 @@
+{
+  "name": "hard_market",
+  "business": "Stress test: noisy, drifting units, strong weekend pattern, a one-off shock during the test",
+  "country": "US",
+  "seed": 6,
+  "lift": {"lift": 0.05},
+  "baseline": {
+    "idio_sd": 0.09, "n_factors": 3, "factor_volatility": 0.012, "loading_sd": 1.5, "geo_trend_sd": 0.3,
+    "weekly_pattern": [0.8, 0.8, 0.85, 0.9, 1.1, 1.4, 1.45],
+    "shocks": [["2024-04-05", 1.5]]
+  },
+  "noise": {"overdispersion": 2.0}
+}

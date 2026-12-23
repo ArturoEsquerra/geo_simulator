@@ -1,0 +1,10 @@
+{
+  "name": "quick_national",
+  "business": "US retailer, +5% campaign, designed by GeoX",
+  "country": "US",
+  "seed": 2026,
+  "geography": {"grain": "cluster", "n_clusters": 80},
+  "time": {"n_pre_periods": 90, "n_test_periods": 28, "n_cooldown_periods": 0},
+  "daily_conversions": 20000,
+  "lift": {"lift": 0.05}
+}

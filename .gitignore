@@ -20,3 +20,6 @@ notebooks/
 build/
 .venv/
 venv/
+
+# the skill ships a small demo file and its answer-key-free examples
+!skills/**/*.csv

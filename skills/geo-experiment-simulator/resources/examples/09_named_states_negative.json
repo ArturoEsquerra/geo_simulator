@@ -1,0 +1,9 @@
+{
+  "name": "named_states_negative",
+  "business": "A cut in spend modelled as -4% in two named states, uneven across their units",
+  "country": "US",
+  "seed": 3,
+  "geography": {"grain": "city", "n_cities": 60},
+  "treatment": {"mode": "explicit", "level": "state", "geos": ["Texas", "Florida"]},
+  "lift": {"lift": -0.04, "geo_heterogeneity": 0.3}
+}

@@ -1,0 +1,11 @@
+{
+  "name": "mexico_weekly",
+  "business": "Weekly data in Mexico: 52 weeks of history, 8-week test, random markets",
+  "country": "Mexico",
+  "seed": 5,
+  "daily_conversions": 12000,
+  "geography": {"grain": "cluster", "n_clusters": 40},
+  "time": {"granularity": "week", "start_date": "2024-01-01", "n_pre_periods": 52, "n_test_periods": 8, "n_cooldown_periods": 4},
+  "treatment": {"mode": "random", "n_geos": 4},
+  "lift": {"lift": 0.06, "cooldown": "decay"}
+}

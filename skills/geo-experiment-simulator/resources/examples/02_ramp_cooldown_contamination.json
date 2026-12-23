@@ -1,0 +1,11 @@
+{
+  "name": "ramp_cooldown_contamination",
+  "business": "US retailer: lift ramps up, decays after the campaign, 20% leaks to neighbouring markets",
+  "country": "US",
+  "seed": 2026,
+  "geography": {"grain": "cluster", "n_clusters": 80},
+  "time": {"n_pre_periods": 90, "n_test_periods": 28, "n_cooldown_periods": 14},
+  "daily_conversions": 20000,
+  "lift": {"lift": 0.05, "shape": "increasing", "cooldown": "decay", "cooldown_decay": 0.5},
+  "contamination": {"share": 0.2, "n_neighbors": 5, "bandwidth_km": 100}
+}

@@ -1,0 +1,8 @@
+{
+  "name": "aa_no_effect",
+  "business": "A/A test: nothing is injected. Does GeoX stay quiet?",
+  "country": "US",
+  "seed": 11,
+  "geography": {"grain": "cluster", "n_clusters": 80},
+  "lift": {"lift": 0.0}
+}

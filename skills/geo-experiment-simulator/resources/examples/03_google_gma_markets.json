@@ -1,0 +1,9 @@
+{
+  "name": "google_gma_markets",
+  "business": "Test over Google GMAs (demo file; replace with your own GMA download)",
+  "country": "US",
+  "seed": 7,
+  "geography": {"grain": "cluster", "mapping": {"file": "gma_demo.csv", "format": "gma"}},
+  "time": {"n_pre_periods": 90, "n_test_periods": 28, "n_cooldown_periods": 14},
+  "lift": {"lift": 0.04, "shape": "increasing", "ramp_periods": 10, "cooldown": "decay", "cooldown_decay": 0.7}
+}

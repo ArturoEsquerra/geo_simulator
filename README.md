@@ -221,6 +221,19 @@ See also Part 9 of the notebook.
 
 [`notebooks/Geo_Simulator_GeoLift_CausalImpact_GeoX.ipynb`](notebooks/Geo_Simulator_GeoLift_CausalImpact_GeoX.ipynb) (Colab-ready) calibrates the baseline from GeoLift's sample panel, simulates US DMA-like clusters, checks cointegration, designs the test with Meridian GeoX, injects the lift, measures it with GeoX, CausalImpact and GeoLift, runs a Monte Carlo (bias, coverage, false positives, power), sweeps contamination, and runs a stress test. Regenerate it with `python notebooks/build_notebook.py`; `..._with_outputs.ipynb` is an executed copy.
 
+## Conversational skill
+
+`skills/geo-experiment-simulator/` is an agent skill (Claude Code, Antigravity, Cursor, ...): describe a geo test in
+plain language and it writes the spec, simulates the market, has Meridian GeoX design the test on the pre-period, injects
+the true lift, measures it, scores GeoX against the truth, and hands back the analyst CSV, an answer key and a Colab
+notebook. It also answers power questions (many worlds, MDE by test length and share treated).
+
+```bash
+npx skills add ArturoEsquerra/geo_simulator --skill geo-experiment-simulator
+```
+
+See [`skills/geo-experiment-simulator/README.md`](skills/geo-experiment-simulator/README.md).
+
 ## Documentation
 
 | File | What |

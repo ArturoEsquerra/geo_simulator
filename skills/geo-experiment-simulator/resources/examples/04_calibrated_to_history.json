@@ -1,0 +1,9 @@
+{
+  "name": "calibrated_to_history",
+  "business": "Baseline noise and trends estimated from the public GeoLift sample (replace with history.file for your own data)",
+  "country": "US",
+  "seed": 4,
+  "geography": {"grain": "cluster", "n_clusters": 80},
+  "history": {"source": "geolift_sample"},
+  "lift": {"lift": 0.05}
+}

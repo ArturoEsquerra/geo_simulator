@@ -1,0 +1,12 @@
+{
+  "name": "power_study",
+  "business": "How reliable is GeoX here, and how long/large must the test be? (30 worlds is about 10 minutes)",
+  "country": "US",
+  "seed": 2,
+  "geography": {"grain": "cluster", "n_clusters": 60},
+  "lift": {"lift": 0.05},
+  "analysis": {
+    "worlds": 30,
+    "design_sweep": {"max_conversions_percent": [0.05, 0.1, 0.2], "test_periods": [14, 28, 42]}
+  }
+}
